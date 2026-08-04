@@ -602,5 +602,167 @@
         "stars": 179
       }
     ]
+  },
+  {
+    "id": "batch-bayesian-optimization-multi-2018",
+    "title": "Batch Bayesian Optimization via Multi-objective Acquisition Ensemble for Automated Analog Circuit Design",
+    "abstract": "MACE performs batch Bayesian optimization by treating several acquisition functions (EI, PI, LCB) as competing objectives and selecting a parallel batch of query points from their Pareto front. The approach improves sample efficiency for automated analog circuit sizing and synthesis.",
+    "venue": "ICML",
+    "year": 2018,
+    "pdf": "https://proceedings.mlr.press/v80/lyu18a.html",
+    "tasks": [
+      "circuit-sizing",
+      "multi-objective-optimization"
+    ],
+    "methods": [
+      "bayesian-optimization",
+      "multi-objective",
+      "acquisition-ensemble"
+    ],
+    "repos": [
+      {
+        "name": "Alaya-in-Matrix/MACE",
+        "url": "https://github.com/Alaya-in-Matrix/MACE",
+        "stars": 30
+      }
+    ]
+  },
+  {
+    "id": "analog-circuit-generator-deep-2019",
+    "title": "Analog Circuit Generator based on Deep Neural Network enhanced Combinatorial Optimization",
+    "abstract": "BagNet accelerates analog circuit sizing by training a deep neural network discriminator that guides an evolutionary combinatorial optimizer toward high-performing designs. Integrated with the Berkeley Analog Generator (BAG), it achieves over 200x better sample efficiency than baseline search.",
+    "venue": "DAC",
+    "year": 2019,
+    "pdf": "https://arxiv.org/abs/1907.10515",
+    "tasks": [
+      "circuit-sizing"
+    ],
+    "methods": [
+      "deep-learning",
+      "evolutionary-algorithm",
+      "combinatorial-optimization"
+    ],
+    "repos": [
+      {
+        "name": "kouroshHakha/bag_deep_ckt",
+        "url": "https://github.com/kouroshHakha/bag_deep_ckt",
+        "stars": 19
+      }
+    ]
+  },
+  {
+    "id": "deep-reinforcement-learning-electrical-2022",
+    "title": "Deep Reinforcement Learning for Analog Circuit Sizing with an Electrical Design Space and Sparse Rewards",
+    "abstract": "This paper transforms the sizing action space from the geometrical to the electrical design domain, allowing deep reinforcement learning agents to be trained for analog circuit sizing without explicit expert guidance and under sparse rewards.",
+    "venue": "MLCAD",
+    "year": 2022,
+    "pdf": "https://dl.acm.org/doi/abs/10.1145/3551901.3556474",
+    "tasks": [
+      "circuit-sizing"
+    ],
+    "methods": [
+      "reinforcement-learning",
+      "deep-learning"
+    ],
+    "repos": [
+      {
+        "name": "electronics-and-drives/MLCAD22",
+        "url": "https://github.com/electronics-and-drives/MLCAD22",
+        "stars": 15
+      }
+    ]
+  },
+  {
+    "id": "general-approach-hierarchical-symmetry-2020",
+    "title": "A General Approach for Identifying Hierarchical Symmetry Constraints for Analog Circuit Layout",
+    "abstract": "This work generates hierarchical symmetry constraints for analog layout using a graph-based formulation, employing a graph neural network for approximate weighted graph matching to detect imperfect structural replicas across the circuit hierarchy.",
+    "venue": "ICCAD",
+    "year": 2020,
+    "pdf": "https://arxiv.org/abs/2010.00051",
+    "tasks": [
+      "analog-layout",
+      "constraint-generation"
+    ],
+    "methods": [
+      "gnn",
+      "graph-matching",
+      "constraint-based"
+    ],
+    "repos": [
+      {
+        "name": "ALIGN-analoglayout/hierarchical-symmetry",
+        "url": "https://github.com/ALIGN-analoglayout/hierarchical-symmetry",
+        "stars": 2
+      }
+    ]
+  },
+  {
+    "id": "bag2-process-portable-framework-2018",
+    "title": "BAG2: A Process-Portable Framework for Generator-Based AMS Circuit Design",
+    "abstract": "BAG2 is a process-portable Python framework for generator-based analog/mixed-signal design that emits schematics, layouts (via XBase/Laygo), and verification testbenches directly from input specifications, enabling design reuse across technology nodes.",
+    "venue": "CICC",
+    "year": 2018,
+    "pdf": "https://ieeexplore.ieee.org/document/8357061",
+    "tasks": [
+      "full-flow",
+      "analog-layout"
+    ],
+    "methods": [
+      "generator-based",
+      "process-portable"
+    ],
+    "repos": [
+      {
+        "name": "ucb-art/BAG_framework",
+        "url": "https://github.com/ucb-art/BAG_framework",
+        "stars": 172
+      }
+    ]
+  },
+  {
+    "id": "effective-analog-mixed-signal-placement-2020",
+    "title": "Effective Analog/Mixed-Signal Circuit Placement Considering System Signal Flow",
+    "abstract": "IdeaPlaceEx is an analytical analog/mixed-signal placer, the placement engine of MAGICAL, that incorporates system signal-flow awareness into the objective to improve placement quality for analog circuits.",
+    "venue": "ICCAD",
+    "year": 2020,
+    "pdf": "https://dl.acm.org/doi/10.1145/3400302.3415625",
+    "tasks": [
+      "analog-layout",
+      "placement"
+    ],
+    "methods": [
+      "analytical-placement",
+      "optimization"
+    ],
+    "repos": [
+      {
+        "name": "krzhu/IdeaPlaceEx",
+        "url": "https://github.com/krzhu/IdeaPlaceEx",
+        "stars": 14
+      }
+    ]
+  },
+  {
+    "id": "silicon-proven-detailed-routing-2020",
+    "title": "Toward Silicon-Proven Detailed Routing for Analog and Mixed-Signal Circuits",
+    "abstract": "Anaroute is a silicon-proven analog/mixed-signal detailed router, the routing engine of MAGICAL, that handles analog-specific design rules and layout constraints to produce manufacturable routing solutions.",
+    "venue": "ICCAD",
+    "year": 2020,
+    "pdf": "https://dl.acm.org/doi/abs/10.1145/3400302.3415660",
+    "tasks": [
+      "analog-layout",
+      "routing"
+    ],
+    "methods": [
+      "constraint-based",
+      "optimization"
+    ],
+    "repos": [
+      {
+        "name": "baloneymath/anaroute",
+        "url": "https://github.com/baloneymath/anaroute",
+        "stars": 15
+      }
+    ]
   }
 ]
