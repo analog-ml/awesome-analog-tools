@@ -108,6 +108,18 @@
     "owner": "StefanSchippers"
   },
   {
+    "id": "netlistdraw",
+    "name": "NetlistDraw",
+    "description": "Generates analog schematics from SPICE, CDL and Spectre netlists using topology-aware placement. Includes an interactive browser canvas, a CLI and editable Analog Canvas export.",
+    "url": "https://github.com/flxkrlv/NetlistDraw",
+    "website": "https://flxkrlv.github.io/NetlistDraw/",
+    "category": "schematic",
+    "tags": ["TypeScript", "schematic", "SPICE", "CDL", "Spectre"],
+    "license": "MIT",
+    "stars": 2,
+    "owner": "flxkrlv"
+  },
+  {
     "id": "skywater-pdk",
     "name": "SkyWater PDK",
     "description": "Google-sponsored fully open-source 130nm CMOS process design kit from SkyWater Technology. Enables manufacturable chip tape-outs.",
